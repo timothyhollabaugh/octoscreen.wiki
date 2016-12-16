@@ -1,5 +1,3 @@
-# Installation
-
 ## Raspberry Pi with Official Display and Raspbian Lite
 
 ***Any reference to `python` or `pip` should be replaced with the correct path from the python virtual envirnment that Octoprint was installed in.***
