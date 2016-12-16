@@ -77,6 +77,10 @@ cd ~/octoscreen
 python main.py
 ```
 Everything should work now. 
-Hit the gear button at the top and change the API key for your Octoprint, as well as the address and port if needed.
+
+**Be sure to put your API key in the Octoscreen settings, or it will not work right**  
+Hit the gear button at the top and change the API key for your Octoprint. The API key can be found in Octoprint's web interface in the settings, in the API section.
+
+You can also change the address and port if needed.
 An address of `127.0.0.1` will connect to a local Octoprint, and a port of `5000` is the default Octoprint port.
 
