@@ -5,9 +5,11 @@ Take a look at [TODO.md](TODO.md) to see what needs to be done.
 ## Important technical information
 
 **Familiarize yourself with [Kivy](https://kivy.org/#home)**
+
 It is used not only for graphics, but kivy Properties are used to store information as well.
 
 **The `get(obj, indexes, e, debug = False)` function**
+
 This is used to get elements of dictionaries, lists, or objects and deals with None and nonexistent keys gracefully.
 
 `obj`: The object, dict, or list to get data from. For example, `app.client.job`.
