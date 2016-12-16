@@ -8,4 +8,4 @@ Octoscreen uses [Kivy](https://kivy.org/#home) for cross-platform graphics. It s
 
 These two factors make Octoscreen very versitile and enable it to be used in many situations. Run it and Octoprint on the same Pi connected to your printer for a simple setup, or separate them and run Octoprint on the Pi, and run Octoscreen on your laptop for distant viewing.
 
-For installation, see [INSTALL.md](INSTALL.md)
+For installation, see [Installation](Installation)
