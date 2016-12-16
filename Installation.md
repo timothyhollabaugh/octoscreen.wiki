@@ -84,3 +84,4 @@ Hit the gear button at the top and change the API key for your Octoprint. The AP
 You can also change the address and port if needed.
 An address of `127.0.0.1` will connect to a local Octoprint, and a port of `5000` is the default Octoprint port.
 
+You can also change all the settings by editing the `octoprintlcd.ini` file
