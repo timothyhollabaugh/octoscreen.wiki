@@ -4,7 +4,7 @@ Take a look at [TODO.md](TODO.md) to see what needs to be done.
 
 ## Important technical information
 
-## Familiarize yourself with [Kivy](https://kivy.org/#home)
+### Familiarize yourself with [Kivy](https://kivy.org/#home)
 It is used not only for graphics, but kivy Properties are used to store information as well.
 
 ### The `get(obj, indexes, e, debug = False)` function
