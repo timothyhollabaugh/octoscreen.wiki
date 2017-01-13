@@ -1,19 +1,15 @@
 # TODO
-## Things to be implemented in the future
 
 ## Fixes
-### Fixes to things that don't work right
- - File list does not update when last file is deleted
+ - File list does not update when last file is deleted ([#4](https://github.com/chickenchuck040/octoscreen/issues/4))
  - Make files tab handle longer filenames better
 
 ## Modifications
-### Changing things
  - Change all references of OctoprintLcd to Octoscreen
  - Display profile name instead of profile ID in System tab under Connection
  - Rearrage Printer tab
 
 ## Additions
-### New stuff to add
  - Add Octoprint's Custom Commands to the Printer tab (Along with rearranging it)
  - Terminal tab for a GCode terminal, along with a GCode on-screen keyboard
 
