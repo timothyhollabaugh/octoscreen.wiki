@@ -1,7 +1,8 @@
 # TODO
 
 ## Fixes
- - File list does not update when last file is deleted ([#4](https://github.com/chickenchuck040/octoscreen/issues/4))
+ - Do not display long Octoprint error messages in the status line [#2](https://github.com/chickenchuck040/octoscreen/issues/2)
+ - File list does not update when last file is deleted [#4](https://github.com/chickenchuck040/octoscreen/issues/4)
  - Make files tab handle longer filenames better
 
 ## Modifications
